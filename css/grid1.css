@@ -1,0 +1,129 @@
+#mainGrid{
+    display: grid;
+    grid-template-areas: 'navbar navbar navbar'
+                          'menue main main'
+                          'menue footer footer';
+}
+#navbar{
+    background-color: antiquewhite;
+    width: 100%;
+    height: 120px;
+    grid-area:navbar ;
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* #navbar{
+    background-color:aqua;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 150px;
+   
+   
+} */
+#navbar ul{
+   
+    list-style: none;
+    display: flex;
+    gap: 80px;
+    margin-right: 40%;
+
+}
+a{
+    text-decoration: none;
+    font-size: 25px;
+}
+
+img{
+    border-radius: 50px;
+    margin-left: 20px;
+}
+
+#main{
+    background-color: pink;
+    width: 100%;
+    height: 900px;
+    grid-area: main;
+   
+}
+
+
+#menue{
+    background-color: red;
+    width: 100%;
+    
+    height: 100%;
+    grid-area: menue;
+   
+}
+#menue ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+   margin-top: 40px;
+    text-align: center;
+}
+#menue ul a{
+    color: blue;
+   padding: 10px;
+   background-color: azure;
+   border-radius: 10px;
+}
+#footer{
+    background-color: plum;
+    width: 100%;
+    height: 120px;
+    grid-area:footer ;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#main{
+    display: grid;
+    grid-template-rows: auto auto ;
+   
+    
+}
+.gridItem{
+    background-color: brown;
+    border: 4px solid black;
+    margin: 5px;
+    border-radius: 8%;
+    padding: 10px;
+    height: 250px;
+    margin-left: 30px;
+    margin-right: 30px;
+    
+}
+.gridItem p{
+  display: inline;
+ position: absolute;
+margin-top: 5%;
+margin-left: 10px;
+
+   
+
+}
+.gridItem img{
+    margin-top: 20px;
+    width: 130px;
+}
+.gridItem h1{
+    margin-left: 50px;
+}
+#footerGrid{
+    display: grid;
+    grid-template-columns: auto;
+    text-align: center;
+}
+#fdiv a{
+    
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}

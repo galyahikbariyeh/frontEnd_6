@@ -1,0 +1,42 @@
+/* 
+
+
+
+*/
+/* class :10 poit  3*10=30 +1==31
+tag name 1point  
+ */
+/* .main .sale .clearance p{
+    color: blueviolet;
+} */
+/*
+2*10=20 +1=21 
+
+*/
+/* rgb 0----255
+0-- black
+255-- white */
+ .sale .clearance p{
+color:rgb(102, 205, 141);
+ }
+/* 10*1+1=11 */
+ .header p{
+    color: plum;
+
+ }
+
+ a{
+    color: brown;
+ }
+
+ a{
+    color: red;
+ }
+ a{
+    color:#0c5e0c;
+ }
+ /* 
+ rgb(ff0000)
+ hex--00(black)---ff(white)
+ rgb(0--255)
+     */

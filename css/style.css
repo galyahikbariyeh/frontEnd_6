@@ -1,0 +1,31 @@
+/* body{
+    background-color: black;
+} */
+
+pre{
+    background-color: brown;
+    font-size: 30px;
+    color: blue;
+}
+
+ul {
+    color: blueviolet;
+    font-size: 30px;
+}
+/* id ---one element */
+#header1{
+    color: blueviolet;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+}
+/* class --- more than one element */
+/*  !important--- color &  background-color */
+.heading{
+    font-size: 20px;
+    background-color: aquamarine !important;
+
+}
+.head1{
+    color: yellow;
+}
